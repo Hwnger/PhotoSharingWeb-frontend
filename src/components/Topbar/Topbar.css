@@ -1,0 +1,266 @@
+.topbar {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-container {
+  display: grid;
+  grid-template-columns: auto 1fr auto; 
+  align-items: center;
+  padding: 0 24px;
+  max-width: 1400px;
+  margin: 0 auto;
+  height: 70px;
+  gap: 20px;
+}
+
+/* ========== COLUMN 1: BRAND / LOGO ========== */
+.nav-brand {
+  color: white;
+  text-decoration: none;
+  font-size: 1.5rem;
+  font-weight: bold;
+  transition: opacity 0.2s;
+  white-space: nowrap;
+  justify-self: start; 
+}
+
+.nav-brand:hover {
+  opacity: 0.9;
+  color: white;
+}
+
+/* ========== COLUMN 2: NAVIGATION LINKS + SUBTITLE ========== */
+.nav-links {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: all 0.2s;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-1px);
+}
+
+.nav-login-link {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.nav-login-link:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.nav-subtitle {
+  white-space: nowrap;
+  border-left: 1px solid rgba(255, 255, 255, 0.3);
+  padding-left: 16px;
+  margin-left: 12px;
+  font-size: 0.85rem;
+  opacity: 0.9;
+  transition: opacity 0.2s;
+  flex-shrink: 0;
+}
+
+/* ========== COLUMN 3: RIGHT SECTION (USER ACTIONS) ========== */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  justify-self: end; 
+}
+
+.nav-greeting {
+  font-size: 0.95rem;
+  padding: 6px 12px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.nav-greeting strong {
+  font-weight: 600;
+  color: #ffd700;
+}
+
+.login-prompt {
+  font-size: 0.95rem;
+  padding: 6px 12px;
+  background: rgba(255, 255, 255, 0.852);
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.add-photo-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  padding: 6px 16px;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.add-photo-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-1px);
+}
+
+.logout-btn {
+  background: rgba(220, 53, 69, 0.8);
+  border: none;
+  color: white;
+  padding: 6px 16px;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.logout-btn:hover {
+  background: #dc3545;
+  transform: translateY(-1px);
+}
+
+.nav-btn {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 8px 16px;
+  font-size: 1rem;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+
+.nav-btn:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* ========== RESPONSIVE: Tablet (max-width: 900px) ========== */
+@media (max-width: 900px) {
+  .nav-container {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    gap: 12px;
+    padding: 12px 16px;
+  }
+  
+  .nav-brand {
+    text-align: center;
+    width: 100%;
+  }
+  
+  .nav-links {
+    order: 2;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .nav-links a {
+    padding: 6px 12px;
+    font-size: 0.85rem;
+  }
+  
+  .nav-subtitle {
+    border-left: none;
+    margin-left: 0;
+    padding-left: 0;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 4px 12px;
+    border-radius: 20px;
+  }
+  
+  .nav-right {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .nav-greeting,
+  .login-prompt,
+  .add-photo-btn,
+  .logout-btn {
+    font-size: 0.8rem;
+    padding: 4px 10px;
+  }
+}
+
+/* ========== RESPONSIVE: Mobile (max-width: 600px) ========== */
+@media (max-width: 600px) {
+  .nav-container {
+    padding: 10px 12px;
+    gap: 10px;
+  }
+  
+  .nav-brand {
+    font-size: 1.2rem;
+  }
+  
+  .nav-links {
+    gap: 6px;
+  }
+  
+  .nav-links a {
+    padding: 5px 10px;
+    font-size: 0.8rem;
+  }
+  
+  .nav-subtitle {
+    font-size: 0.75rem;
+  }
+  
+  .nav-right {
+    gap: 10px;
+  }
+  
+  .nav-greeting,
+  .login-prompt,
+  .add-photo-btn,
+  .logout-btn {
+    font-size: 0.75rem;
+    padding: 4px 8px;
+  }
+}
+
+/* ========== ANIMATION & UTILITIES ========== */
+.nav-subtitle {
+  transition: opacity 0.2s ease;
+}
+
+@media (max-width: 480px) {
+  .nav-subtitle {
+    display: none;
+  }
+}
+
+.topbar {
+  transition: box-shadow 0.3s ease;
+}
+
+.topbar:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
